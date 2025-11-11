@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <!-- Meta -->
+  <meta charset="utf-8" />
+  <meta name="author" content="한솔요리학원" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <meta name="keywords" content="한솔요리학원, 개인정보처리방침, 개인정보 보호" />
+  <meta name="description" content="한솔요리학원 개인정보처리방침" />
+  <title>개인정보 처리방침 | 한솔요리학원</title>
+
+  <!-- Favicon / App Icons (경로는 프로젝트 구조에 맞게 유지) -->
+  <link rel="shortcut icon" href="img/logos/favicon.png" />
+  <link rel="apple-touch-icon" href="img/logos/apple-touch-icon-57x57.png" />
+  <link rel="apple-touch-icon" sizes="72x72" href="img/logos/apple-touch-icon-72x72.png" />
+  <link rel="apple-touch-icon" sizes="114x114" href="img/logos/apple-touch-icon-114x114.png" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" />
+
+  <!-- Custom Styles -->
+  <style>
+    :root {
+      --brand: #005a9a;
+      --brand-900: #004a80;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    /* 레이아웃 규칙 (사용자 선호 반영) */
+    .content-wrap {
+      width: 90vw;
+      max-width: 1200px;
+      margin-inline: auto;
+    }
+
+    /* Hero (페이지 타이틀) */
+    .hero {
+      position: relative;
+      min-height: 220px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      text-align: center;
+      background: url('/img/bg/bg-04.png') center/cover no-repeat;
+      isolation: isolate;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,.55);
+      z-index: -1;
+    }
+    .hero h1 { font-weight: 700; letter-spacing: -0.02em; }
+
+    /* Breadcrumb */
+    .breadcrumb-wrap {
+      background: rgba(255,255,255,.12);
+      display: inline-block;
+      padding: .35rem .75rem;
+      border-radius: 999px;
+      backdrop-filter: blur(2px);
+    }
+    .breadcrumb .breadcrumb-item + .breadcrumb-item::before { color: #cfe2ff; }
+    .breadcrumb a { color: #e0f0ff; text-decoration: none; }
+    .breadcrumb .active { color: #fff; }
+
+    /* 본문 */
+    section.policy {
+      padding: 56px 0 80px;
+    }
+    .policy h2 { color: var(--brand); font-weight: 700; margin-bottom: .75rem; }
+    .policy h3 { color: var(--brand-900); font-weight: 700; margin-top: 2rem; }
+    .policy p { line-height: 1.75; }
+    .policy ul { padding-left: 1.1rem; }
+    .policy li { margin: .25rem 0; }
+
+    /* 좌측 TOC */
+    .toc .list-group-item {
+      border: 0; border-left: 3px solid transparent; border-radius: 0;
+      padding-left: .75rem;
+    }
+    .toc .list-group-item.active, .toc .list-group-item:hover {
+      border-left-color: var(--brand);
+      background: rgba(0, 90, 154, .06);
+      color: var(--brand);
+      font-weight: 600;
+    }
+    @media (min-width: 992px) {
+      .toc { position: sticky; top: 90px; }
+    }
+
+    /* Footer */
+    footer a { text-decoration: none; }
+
+    /* 프리로더 (선택 사항) */
+    #preloader { position: fixed; inset: 0; background: #fff; z-index: 9999; display: grid; place-items: center; }
+    #preloader .spinner-border { width: 3rem; height: 3rem; color: var(--brand); }
+
+    /* back-to-top */
+    .to-top { position: fixed; right: 16px; bottom: 16px; display: none; z-index: 1040; }
+  </style>
+</head>
+
+<body>
+  <!-- Preloader -->
+  <div id="preloader" aria-label="Loading">
+    <div class="spinner-border" role="status" aria-hidden="true"></div>
+  </div>
+
+  <!-- 헤더(간단 샘플) — 실제 프로젝트의 공용 헤더 인클루드로 교체 가능 -->
+  <header class="border-bottom py-2">
+    <div class="content-wrap d-flex align-items-center justify-content-between">
+      <a class="d-inline-flex align-items-center" href="index.html">
+        <span class="fw-bold text-dark">한솔요리학원</span>
+      </a>
+      <nav class="d-none d-md-flex gap-3 small">
+        <a class="text-dark" href="index.html">Home</a>
+        <span class="text-secondary">|</span>
+        <span class="text-dark fw-semibold">개인정보 처리방침</span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="content-wrap">
+      <h1 class="display-6 mb-3">개인정보 처리방침</h1>
+      <nav class="breadcrumb-wrap" aria-label="breadcrumb">
+        <ol class="breadcrumb m-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">개인정보 처리방침</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- 본문 -->
+  <section class="policy">
+    <div class="content-wrap">
+      <div class="row g-4">
+        <!-- 좌측: 목차 -->
+        <aside class="col-lg-3">
+          <div class="toc">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h2 class="h5 mb-3">목차</h2>
+                <div class="list-group list-group-flush small">
+                  <a href="#intro" class="list-group-item">개요</a>
+                  <a href="#sec1" class="list-group-item">제1조. 처리 목적</a>
+                  <a href="#sec2" class="list-group-item">제2조. 처리 항목</a>
+                  <a href="#sec3" class="list-group-item">제3조. 보유·이용기간</a>
+                  <a href="#sec4" class="list-group-item">제4조. 파기절차 및 방법</a>
+                  <a href="#sec5" class="list-group-item">제5조. 제3자 제공</a>
+                  <a href="#sec6" class="list-group-item">제6조. 처리위탁</a>
+                  <a href="#sec7" class="list-group-item">제7조. 정보주체 권리</a>
+                  <a href="#sec8" class="list-group-item">제8조. 보호책임자</a>
+                  <a href="#sec9" class="list-group-item">제9조. 방침 변경</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- 우측: 콘텐츠 -->
+        <main class="col-lg-9">
+          <article class="card shadow-sm">
+            <div class="card-body p-4 p-lg-5">
+              <header class="mb-4" id="intro">
+                <h2 class="mb-2">한솔요리학원 개인정보처리방침</h2>
+                <p class="text-muted mb-0">개발자/법인명: <strong>한솔요리학원</strong></p> <p>앱명: <strong>한솔요리학원</strong></p>
+                <p class="text-muted">Google Play 사용자 데이터 정책의 요구사항을 충족하도록 구성되었습니다.</p> <p>문의: <a href="mailto:yhkim01@hscook.com">yhkim01@hscook.com</a> / 02-778-5252</p>
+              </header>
+
+              <section class="mb-4">
+                <h3 class="h4">개인정보처리방침</h3>
+                <p>한솔요리학원(이하 '회사')은 「개인정보 보호법」 등 관련 법령에 따라 정보주체의 개인정보를 보호하고, 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 다음과 같은 개인정보처리방침을 수립·공개합니다. 본 방침은 모바일 애플리케이션(앱) “한솔요리학원”에서 수집하는 개인정보에 적용됩니다.</p>
+              </section>
+
+              <section id="sec1" class="mb-4">
+                <h3 class="h4">제1조(개인정보의 처리 목적)</h3>
+                <p>회사는 다음의 목적을 위하여 개인정보를 처리합니다. 처리한 개인정보는 다음의 목적 이외의 용도로는 사용되지 않으며, 이용 목적이 변경될 시에는 사전 동의를 구할 예정입니다.</p>
+                <ul>
+                  <li>서비스 제공 및 관리</li>
+                  <li>회원관리 및 본인인증</li>
+                  <li>고객 상담 및 불만 처리</li>
+                  <li>마케팅 및 광고에 활용</li>
+                </ul>
+              </section>
+
+              <section id="sec2" class="mb-4">
+                <h3 class="h4">제2조(처리하는 개인정보 항목)</h3>
+                <p>회사는 회원가입, 서비스 이용, 이벤트 응모 등 필요에 따라 다음의 개인정보 항목을 수집할 수 있습니다.</p>
+                <ul>
+                  <li>필수항목: 성명, 연락처, 생년월일, 이메일</li>
+                  <li>선택항목: 긴급연락처, 관계, 주소, 인지매체</li>
+                </ul>
+              </section>
+
+              <section id="sec3" class="mb-4">
+                <h3 class="h4">제3조(개인정보의 보유 및 이용기간)</h3>
+                <p>회사는 법령에 따른 개인정보 보유·이용기간 또는 정보주체로부터 개인정보를 수집 시에 동의받은 개인정보 보유·이용기간 내에서 개인정보를 처리 및 보유합니다.</p>
+                <ul>
+                  <li>회원정보: 탈퇴 시까지 보유</li>
+                  <li>부정이용기록: 1년</li>
+                  <li>상거래 기록: 5년 (전자상거래 등에서의 소비자보호에 관한 법률)</li>
+                </ul>
+              </section>
+
+              <section id="sec4" class="mb-4">
+                <h3 class="h4">제4조(개인정보의 파기절차 및 방법)</h3>
+                <p>회사는 개인정보 보유기간의 경과, 처리 목적 달성, 사업 종료 등 개인정보가 불필요하게 되었을 때에는 지체 없이 해당 개인정보를 파기합니다.</p>
+                <ul>
+                  <li>파기절차: 내부 정책에 따라 별도 파기 절차를 거쳐 개인정보를 선정</li>
+                  <li>파기방법: 전자적 파일 형태는 기록을 재생할 수 없는 방법으로 삭제, 종이 문서는 분쇄기로 파쇄</li>
+                </ul>
+              </section>
+
+              <section id="sec5" class="mb-4">
+                <h3 class="h4">제5조(개인정보의 제3자 제공)</h3>
+                <p>회사는 정보주체의 동의, 법률의 특별한 규정 등 개인정보 보호법에 따른 경우를 제외하고는 개인정보를 제3자에게 제공하지 않습니다.</p>
+              </section>
+
+              <section id="sec6" class="mb-4">
+                <h3 class="h4">제6조(개인정보의 처리 위탁)</h3>
+                <p>회사는 서비스 이행을 위해 필요한 경우 개인정보 처리를 외부 전문 업체에 위탁할 수 있으며, 위탁 시 법령에 따라 안전하게 관리하도록 계약서 등을 통해 명시적으로 규정합니다.</p>
+              </section>
+
+              <section id="sec7" class="mb-4">
+                <h3 class="h4">제7조(정보주체의 권리·의무 및 행사방법)</h3>
+                <p>정보주체는 언제든지 개인정보 열람, 정정, 삭제, 처리정지 요청 등의 권리를 행사할 수 있습니다. 권리 행사는 개인정보 보호책임자에게 서면, 이메일 등을 통해 가능합니다.</p>
+              </section>
+
+              <section id="sec8" class="mb-4">
+                <h3 class="h4">제8조(개인정보 보호책임자)</h3>
+                <p>회사는 개인정보 처리에 관한 업무를 총괄해서 책임지는 개인정보 보호책임자를 지정하고 있습니다.</p>
+                <ul>
+                  <li>책임자: 김윤환</li>
+                  <li>연락처: <a href="mailto:yhkim01@hscook.com">yhkim01@hscook.com</a>, 02-778-5252</li>
+                </ul>
+              </section>
+
+              <section id="sec9" class="mb-2">
+                <h3 class="h4">제9조(개인정보 처리방침 변경)</h3>
+                <p>본 개인정보처리방침은 <strong>2025년 5월 23일</strong>부터 적용됩니다. 법령 및 회사 정책에 따른 변경 시 웹사이트 공지사항을 통해 사전 안내할 것입니다.</p>
+              </section>
+
+              <hr class="my-4" />
+              <div class="d-flex justify-content-between align-items-center small text-muted">
+                <span>문서 버전: v1.0</span>
+                <span>&copy; <span class="current-year"></span> Hansol LMS</span>
+              </div>
+            </div>
+          </article>
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white pt-5">
+    <div class="content-wrap">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <a href="index.html" class="d-inline-flex align-items-center mb-3">
+            <img src="img/logos/footer-light-logo.png" alt="Footer Logo" height="40" class="me-2" />
+            <span class="fw-semibold text-white">한솔요리학원</span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-6">
+          <p class="mb-0">
+            대표 : 이서욱 | 대표전화 02.778.5252 | 서울특별시 중구 삼일대로 395<br />
+            운영등록번호 : 제1874호 | 사업자등록번호 : 101-81-71850<br />
+            통신판매번호 : 제 2015-서울종로-0303호<br />
+            개인정보관리책임자 : 김윤환 <a href="mailto:yhkim01@hscook.com" class="text-secondary">yhkim01@hscook.com</a> | 교육담당 : 본원 대표
+          </p>
+        </div>
+      </div>
+      <div class="text-center border-top border-secondary mt-4 py-3">
+        <p class="mb-0 text-white-50">&copy; <span class="current-year"></span> LMS Powered by <a href="#" class="text-secondary">Hansol</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#top" class="btn btn-primary rounded-circle to-top" aria-label="맨 위로 이동">
+    ↑
+  </a>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    // 프리로더 제거
+    window.addEventListener('load', function() {
+      const pr = document.getElementById('preloader');
+      if (pr) pr.style.display = 'none';
+    });
+
+    // 현재 연도
+    for (const el of document.querySelectorAll('.current-year')) {
+      el.textContent = new Date().getFullYear();
+    }
+
+    // Back-to-top 버튼 표시
+    const toTop = document.querySelector('.to-top');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        toTop.style.display = 'inline-flex';
+      } else {
+        toTop.style.display = 'none';
+      }
+    });
+
+    // TOC active 처리 (간단한 관찰자)
+    const tocLinks = document.querySelectorAll('.toc .list-group-item');
+    const sections = [...tocLinks].map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = '#' + entry.target.id;
+          tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
+        }
+      });
+    }, { rootMargin: '-30% 0px -60% 0px', threshold: [0, 1] });
+
+    sections.forEach(sec => io.observe(sec));
+  </script>
+</body>
+</html>
